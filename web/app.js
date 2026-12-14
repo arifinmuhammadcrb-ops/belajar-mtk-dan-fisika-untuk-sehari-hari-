@@ -1,0 +1,402 @@
+const lessons = [
+  {
+    id: "pecahan",
+    subject: "matematika",
+    icon: "🍕",
+    label: "MATEMATIKA",
+    title: "Pecahan itu bagian dari sesuatu",
+    tagline: "Pizza, potongan, dan angka yang kelihatan rumit.",
+    time: "3 menit",
+    level: "Mulai dari sini",
+    intro: "Pernah bagi pizza bareng teman? Selamat, kamu sudah pernah pakai pecahan.",
+    story: "Satu pizza dipotong jadi 4 bagian sama besar. Kamu makan 3 potong. Berarti kamu makan tiga dari empat bagian pizza.",
+    concept: "Angka bawah menunjukkan jumlah semua potongan. Angka atas menunjukkan berapa potongan yang kita ambil.",
+    formula: "3/4 = tiga dari empat bagian",
+    steps: [
+      "Penyebut (angka bawah) = total bagian yang sama besar.",
+      "Pembilang (angka atas) = bagian yang sedang kita hitung.",
+      "Makin banyak bagian yang diambil, makin besar pecahan pizza yang dimakan."
+    ],
+    example: "Kalau 1 dari 4 potong tersisa, bagian yang tersisa adalah 1/4.",
+    quiz: {
+      prompt: "Kue dipotong menjadi 8 bagian. Kamu makan 3 bagian. Pecahan yang kamu makan adalah…",
+      choices: ["3/8", "8/3", "3/5", "5/8"],
+      answer: 0,
+      hint: "Angka bawah adalah jumlah semua potongan. Angka atas adalah yang kamu makan.",
+      explain: "Betul! Totalnya 8 potong, dan yang dimakan 3, jadi 3/8."
+    }
+  },
+  {
+    id: "desimal",
+    subject: "matematika",
+    icon: "🧃",
+    label: "MATEMATIKA",
+    title: "Desimal itu bagian dari satu",
+    tagline: "Angka berkoma ternyata sering kamu temui.",
+    time: "3 menit",
+    level: "Angka sehari-hari",
+    intro: "Desimal dipakai untuk menulis bagian dari satu benda—mulai dari uang sampai ukuran minuman.",
+    story: "Botol berisi 1 liter jus. Kalau diminum setengahnya, sisa jusnya 0,5 liter. Angka 0,5 artinya lima persepuluh, atau setengah.",
+    concept: "Koma memisahkan angka utuh dari bagian yang lebih kecil dari satu. Setiap langkah ke kanan nilainya dibagi sepuluh.",
+    formula: "0,5 = 5/10 = 1/2",
+    steps: [
+      "Angka pertama setelah koma adalah persepuluhan: 0,5 berarti 5 persepuluh.",
+      "Dua angka setelah koma menunjukkan perseratusan: 0,25 berarti 25 perseratus.",
+      "Nol di belakang desimal tidak mengubah nilai: 0,5 sama dengan 0,50."
+    ],
+    example: "Rp2.500,50 berarti dua ribu lima ratus rupiah dan lima puluh sen.",
+    quiz: {
+      prompt: "Mana yang nilainya lebih besar: 0,7 atau 0,65?",
+      choices: ["0,7", "0,65", "Sama besar", "Tidak bisa dibandingkan"],
+      answer: 0,
+      hint: "Tulis 0,7 sebagai 0,70. Sekarang bandingkan 70 perseratus dengan 65 perseratus.",
+      explain: "Betul! 0,7 = 0,70, dan 70 perseratus lebih besar dari 65 perseratus."
+    }
+  },
+  {
+    id: "persentase",
+    subject: "matematika",
+    icon: "🏷️",
+    label: "MATEMATIKA",
+    title: "Persentase & diskon",
+    tagline: "Biar tahu harga asli promo, bukan cuma tulisan gede.",
+    time: "4 menit",
+    level: "Gampang dipakai",
+    intro: "Persen artinya “dari setiap 100”. Diskon 20% berarti potongan sebesar 20 dari setiap 100 rupiah harga.",
+    story: "Sepatu harganya Rp100.000 dan sedang diskon 20%. Berapa yang kamu hemat, dan berapa harga akhirnya?",
+    concept: "Cari dulu nilai diskonnya, lalu kurangi dari harga awal. Diskon bukan harga yang harus dibayar.",
+    formula: "diskon = persen × harga awal",
+    steps: [
+      "Ubah persen jadi pecahan per 100: 20% = 20/100 = 0,2.",
+      "Kalikan dengan harga: 0,2 × Rp100.000 = Rp20.000.",
+      "Kurangi dari harga awal: Rp100.000 − Rp20.000 = Rp80.000."
+    ],
+    example: "Harga setelah diskon 20% adalah Rp80.000. Kamu menghemat Rp20.000.",
+    quiz: {
+      prompt: "Kaos Rp50.000 mendapat diskon 10%. Berapa harga setelah diskon?",
+      choices: ["Rp45.000", "Rp40.000", "Rp49.000", "Rp5.000"],
+      answer: 0,
+      hint: "10% dari Rp50.000 itu Rp5.000. Harga akhir = harga awal dikurangi diskon.",
+      explain: "Yap! Diskonnya Rp5.000, jadi harganya Rp50.000 − Rp5.000 = Rp45.000."
+    }
+  },
+  {
+    id: "aljabar",
+    subject: "matematika",
+    icon: "📦",
+    label: "MATEMATIKA",
+    title: "PLSV: cari isi kotaknya",
+    tagline: "Persamaan linear satu variabel, versi gampangnya.",
+    time: "4 menit",
+    level: "Pecahkan misteri",
+    intro: "PLSV punya satu variabel (biasanya x) dan pangkat tertingginya satu. Namanya panjang, idenya cuma mencari angka yang belum diketahui.",
+    story: "Di dalam kotak ada sejumlah kelereng. Setelah ditambah 5 kelereng, jumlahnya jadi 12. Berapa isi kotak tadi?",
+    concept: "Persamaan itu seperti timbangan yang seimbang. Apa pun yang dilakukan pada satu sisi, lakukan juga pada sisi lain.",
+    formula: "x + 5 = 12",
+    steps: [
+      "Kita ingin x sendirian di satu sisi.",
+      "Karena ada +5, kurangi kedua sisi dengan 5.",
+      "Jadi x = 12 − 5 = 7."
+    ],
+    example: "Cek lagi: 7 + 5 = 12. Pas! Isi kotak adalah 7 kelereng.",
+    quiz: {
+      prompt: "Kalau x + 8 = 15, berapa nilai x?",
+      choices: ["23", "7", "8", "15"],
+      answer: 1,
+      hint: "Balikkan operasi tambah dengan mengurangi 8 dari kedua sisi.",
+      explain: "Benar! x = 15 − 8 = 7. Kalau dicek, 7 + 8 memang 15."
+    }
+  },
+  {
+    id: "kelajuan",
+    subject: "fisika",
+    icon: "🚲",
+    label: "FISIKA",
+    title: "Seberapa cepat kamu melaju?",
+    tagline: "Pakai perjalanan sehari-hari buat memahami kelajuan.",
+    time: "4 menit",
+    level: "Gerak & waktu",
+    intro: "Fisika membantu kita menggambarkan dunia. Kita mulai dari pertanyaan simpel: seberapa cepat sesuatu bergerak?",
+    story: "Kamu bersepeda sejauh 12 kilometer selama 2 jam. Kalau kecepatannya stabil, berapa kilometer yang ditempuh setiap jam?",
+    concept: "Kelajuan membandingkan jarak yang ditempuh dengan waktu yang dibutuhkan. Satuan jarak dan waktu ikut menentukan satuannya.",
+    formula: "kelajuan = jarak ÷ waktu",
+    steps: [
+      "Jarak yang ditempuh = 12 km.",
+      "Waktu perjalanan = 2 jam.",
+      "12 km ÷ 2 jam = 6 km/jam."
+    ],
+    example: "Pada kelajuan 6 km/jam, dalam 1 jam kamu menempuh 6 kilometer.",
+    quiz: {
+      prompt: "Sebuah bus menempuh 150 km dalam 3 jam. Berapa kelajuannya?",
+      choices: ["50 km/jam", "450 km/jam", "153 km/jam", "30 km/jam"],
+      answer: 0,
+      hint: "Gunakan kelajuan = jarak ÷ waktu.",
+      explain: "Betul! 150 km ÷ 3 jam = 50 km/jam."
+    }
+  },
+  {
+    id: "gaya",
+    subject: "fisika",
+    icon: "🛒",
+    label: "FISIKA",
+    title: "Dorongan, massa, dan percepatan",
+    tagline: "Kenapa troli kosong lebih gampang didorong?",
+    time: "5 menit",
+    level: "Gaya & gerak",
+    intro: "Pernah mendorong troli belanja yang penuh? Kita pakai pengalaman itu untuk memahami hubungan gaya dan gerak.",
+    story: "Troli kosong lebih mudah dipercepat daripada troli penuh. Untuk membuat benda yang lebih berat bergerak makin cepat, dibutuhkan dorongan yang lebih besar.",
+    concept: "Untuk massa yang sama, gaya lebih besar menghasilkan percepatan lebih besar. Untuk percepatan yang sama, massa lebih besar butuh gaya lebih besar.",
+    formula: "gaya = massa × percepatan (F = m × a)",
+    steps: [
+      "Massa diukur dalam kilogram (kg).",
+      "Percepatan diukur dalam meter per sekon kuadrat (m/s²).",
+      "Kalikan keduanya untuk mendapat gaya dalam newton (N)."
+    ],
+    example: "Benda 2 kg dipercepat 3 m/s²: F = 2 × 3 = 6 N.",
+    quiz: {
+      prompt: "Benda bermassa 4 kg mengalami percepatan 2 m/s². Berapa gaya yang bekerja?",
+      choices: ["8 N", "6 N", "2 N", "16 N"],
+      answer: 0,
+      hint: "Gunakan F = m × a. Kalikan 4 kg dengan 2 m/s².",
+      explain: "Benar! F = 4 × 2 = 8 N."
+    }
+  }
+];
+
+const storageKey = "ruang-nalar-selesai-v1";
+const grid = document.querySelector("#lesson-grid");
+const emptyState = document.querySelector("#empty-state");
+const catalog = document.querySelector("#materi");
+const lessonView = document.querySelector("#lesson-view");
+const lessonContent = document.querySelector("#lesson-content");
+const progressFill = document.querySelector("#progress-fill");
+const progressTrack = document.querySelector(".progress-track");
+const progressMessage = document.querySelector("#progress-message");
+const headerCompleted = document.querySelector("#header-completed");
+const activeFilterButtons = document.querySelectorAll("[data-filter]");
+let activeFilter = "semua";
+let activeLesson = null;
+let answeredCorrectly = false;
+let completedLessons = loadProgress();
+
+function loadProgress() {
+  try {
+    const saved = localStorage.getItem(storageKey);
+    if (!saved) {
+      return new Set();
+    }
+
+    const parsed = JSON.parse(saved);
+    if (!Array.isArray(parsed)) {
+      throw new TypeError("Format progres bukan daftar misi.");
+    }
+    return new Set(parsed.filter((id) => lessons.some((lesson) => lesson.id === id)));
+  } catch (error) {
+    console.warn("Progres tersimpan tidak bisa dibaca; memulai progres baru.", error);
+    return new Set();
+  }
+}
+
+function saveProgress() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify([...completedLessons]));
+    return true;
+  } catch (error) {
+    console.error("Progres tidak bisa disimpan di perangkat ini.", error);
+    return false;
+  }
+}
+
+function renderProgress() {
+  const completed = completedLessons.size;
+  const total = lessons.length;
+  const percentage = (completed / total) * 100;
+
+  headerCompleted.textContent = String(completed);
+  document.querySelector("#header-total").textContent = String(total);
+  progressFill.style.width = `${percentage}%`;
+  progressTrack.setAttribute("aria-valuemax", String(total));
+  progressTrack.setAttribute("aria-valuenow", String(completed));
+
+  if (completed === total) {
+    progressMessage.textContent = "Semua misi selesai. Keren, kamu terus belajar!";
+  } else if (completed > 0) {
+    progressMessage.textContent = `${completed} misi selesai. Satu langkah lagi bikin makin paham.`;
+  } else {
+    progressMessage.textContent = "Pilih satu misi buat mulai.";
+  }
+}
+
+function renderCards() {
+  const visibleLessons = lessons.filter(
+    (lesson) => activeFilter === "semua" || lesson.subject === activeFilter
+  );
+
+  grid.innerHTML = visibleLessons
+    .map((lesson) => {
+      const done = completedLessons.has(lesson.id);
+      return `
+        <button class="lesson-card" type="button" data-id="${lesson.id}" data-subject="${lesson.subject}">
+          <span class="card-topline">
+            <span class="card-icon" aria-hidden="true">${lesson.icon}</span>
+            <span class="card-tag">${lesson.label}</span>
+          </span>
+          <h3>${lesson.title}</h3>
+          <p>${lesson.tagline}</p>
+          <span class="card-footer">
+            <span>${lesson.time} · ${lesson.level}</span>
+            <span class="${done ? "card-done" : "card-cta"}">${done ? "✓ Selesai" : "Mulai →"}</span>
+          </span>
+        </button>
+      `;
+    })
+    .join("");
+
+  emptyState.hidden = visibleLessons.length > 0;
+}
+
+function renderLesson(lesson) {
+  activeLesson = lesson;
+  answeredCorrectly = false;
+  catalog.hidden = true;
+  document.querySelector(".progress-section").hidden = true;
+  document.querySelector(".kind-note").hidden = true;
+  lessonView.hidden = false;
+  lessonContent.innerHTML = `
+    <article class="lesson-sheet">
+      <div class="lesson-meta">
+        <span class="${lesson.subject === "fisika" ? "meta-physics" : ""}">${lesson.label}</span>
+        <span>${lesson.time}</span>
+        <span>${lesson.level}</span>
+      </div>
+      <h1 class="lesson-title" id="lesson-title" tabindex="-1">${lesson.title}</h1>
+      <p class="lesson-intro">${lesson.intro}</p>
+
+      <div class="story-box">
+        <p class="box-label">Bayangin ini</p>
+        <p>${lesson.story}</p>
+      </div>
+
+      <div class="concept-box">
+        <p class="box-label">Intinya</p>
+        <p>${lesson.concept}</p>
+        <span class="formula">${lesson.formula}</span>
+        <ol class="lesson-steps">
+          ${lesson.steps.map((step, index) => `<li><span class="step-number">${index + 1}</span><span>${step}</span></li>`).join("")}
+        </ol>
+      </div>
+
+      <div class="example-box">
+        <p class="box-label">Contoh cepat</p>
+        <p>${lesson.example}</p>
+      </div>
+
+      <section class="quiz-box" aria-labelledby="quiz-title">
+        <h3 id="quiz-title">Coba satu soal</h3>
+        <p class="quiz-prompt">${lesson.quiz.prompt}</p>
+        <div class="answer-list">
+          ${lesson.quiz.choices.map((choice, index) => `
+            <button class="answer-choice" type="button" data-option="${index}">${choice}</button>
+          `).join("")}
+        </div>
+        <p class="feedback" id="quiz-feedback" role="status" aria-live="polite"></p>
+        <div class="quiz-actions">
+          <button class="button button-secondary" id="hint-button" type="button">Kasih petunjuk</button>
+        </div>
+        <button class="button button-primary complete-button" id="complete-button" type="button" hidden>
+          Tandai misi selesai ✓
+        </button>
+      </section>
+    </article>
+  `;
+
+  lessonContent.querySelectorAll("[data-option]").forEach((button) => {
+    button.addEventListener("click", () => checkAnswer(Number(button.dataset.option)));
+  });
+  lessonContent.querySelector("#hint-button").addEventListener("click", showHint);
+  lessonContent.querySelector("#complete-button").addEventListener("click", completeLesson);
+  lessonContent.querySelector("h1").focus({ preventScroll: true });
+  lessonView.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function checkAnswer(selectedIndex) {
+  const feedback = lessonContent.querySelector("#quiz-feedback");
+  const choices = lessonContent.querySelectorAll("[data-option]");
+  choices.forEach((choice) => choice.classList.remove("is-wrong"));
+
+  if (selectedIndex === activeLesson.quiz.answer) {
+    answeredCorrectly = true;
+    choices.forEach((choice) => {
+      choice.disabled = true;
+      if (Number(choice.dataset.option) === selectedIndex) {
+        choice.classList.add("is-correct");
+      }
+    });
+    feedback.textContent = activeLesson.quiz.explain;
+    feedback.className = "feedback is-correct";
+    lessonContent.querySelector("#complete-button").hidden = false;
+  } else {
+    const selectedChoice = lessonContent.querySelector(`[data-option="${selectedIndex}"]`);
+    selectedChoice.classList.add("is-wrong");
+    feedback.textContent = "Belum tepat, tapi nggak apa-apa. Coba lagi atau minta petunjuk.";
+    feedback.className = "feedback is-wrong";
+  }
+}
+
+function showHint() {
+  const feedback = lessonContent.querySelector("#quiz-feedback");
+  feedback.textContent = activeLesson.quiz.hint;
+  feedback.className = "feedback";
+}
+
+function completeLesson() {
+  if (!answeredCorrectly || !activeLesson) {
+    return;
+  }
+
+  completedLessons.add(activeLesson.id);
+  const saved = saveProgress();
+  renderProgress();
+  if (!saved) {
+    progressMessage.textContent = "Progres untuk sesi ini tersimpan, tapi belum bisa disimpan di perangkat.";
+  }
+  renderCards();
+  lessonContent.querySelector("#complete-button").textContent = "Misi selesai ✓";
+  lessonContent.querySelector("#complete-button").disabled = true;
+}
+
+activeFilterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    activeFilter = button.dataset.filter;
+    activeFilterButtons.forEach((filterButton) => {
+      const selected = filterButton === button;
+      filterButton.classList.toggle("is-active", selected);
+      filterButton.setAttribute("aria-pressed", String(selected));
+    });
+    renderCards();
+  });
+});
+
+grid.addEventListener("click", (event) => {
+  const card = event.target.closest("[data-id]");
+  if (!card) {
+    return;
+  }
+  const lesson = lessons.find((item) => item.id === card.dataset.id);
+  if (lesson) {
+    renderLesson(lesson);
+  }
+});
+
+document.querySelector("#back-button").addEventListener("click", () => {
+  activeLesson = null;
+  lessonView.hidden = true;
+  catalog.hidden = false;
+  document.querySelector(".progress-section").hidden = false;
+  document.querySelector(".kind-note").hidden = false;
+  catalog.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+document.querySelector("#header-total").textContent = String(lessons.length);
+renderProgress();
+renderCards();

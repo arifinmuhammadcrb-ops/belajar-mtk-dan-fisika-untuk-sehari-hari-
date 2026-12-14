@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Belajar matematika dan fisika lewat cerita, contoh sehari-hari, dan kuis singkat."
+    >
+    <meta name="theme-color" content="#f6f5ef">
+    <link rel="icon" href="data:,">
+    <title>Ruang Nalar — Belajar sampai nyambung</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke materi</a>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Ruang Nalar, beranda">
+        <span class="brand-mark" aria-hidden="true">rn</span>
+        <span>ruang<span class="brand-accent">nalar</span></span>
+      </a>
+      <div class="header-progress" aria-live="polite">
+        <span class="progress-spark" aria-hidden="true">✦</span>
+        <span><strong id="header-completed">0</strong>/<span id="header-total">5</span> misi</span>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> MATEMATIKA + FISIKA, TANPA TAKUT SALAH</p>
+          <h1 id="hero-title">Belajar sampai<br><span class="text-highlight">“oh, gitu toh!”</span></h1>
+          <p class="hero-description">
+            Nggak harus jago dulu. Kita mulai dari hal yang dekat sama hidupmu,
+            satu konsep kecil setiap kali.
+          </p>
+          <a class="button button-primary" href="#materi">Pilih misi pertamaku <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-note note-top">pelan-pelan aja</div>
+          <div class="hero-equation">
+            <span class="equation-small">nggak harus langsung bisa</span>
+            <span class="equation-big">coba <span>→</span> paham</span>
+            <span class="equation-smile">:) <i>setiap langkah berarti</i></span>
+          </div>
+          <div class="hero-note note-bottom">salah juga belajar ✦</div>
+          <span class="floating-shape shape-star">✳</span>
+          <span class="floating-shape shape-plus">+</span>
+          <span class="floating-shape shape-dot"></span>
+        </div>
+      </section>
+
+      <section class="progress-section" aria-label="Progres belajar">
+        <div class="progress-copy">
+          <div class="progress-icon" aria-hidden="true">🌱</div>
+          <div>
+            <p class="progress-title">Langkah kecil tetap kemajuan</p>
+            <p class="progress-subtitle" id="progress-message">Pilih satu misi buat mulai.</p>
+          </div>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Progres misi" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </section>
+
+      <section class="catalog" id="materi" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">BELAJAR SESUAI RITMEMU</p>
+            <h2 id="catalog-title">Pilih misi belajarmu</h2>
+          </div>
+          <p class="section-aside">Cuma beberapa menit. Bebas mulai dari mana aja.</p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter mata pelajaran">
+          <button class="filter-button is-active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
+          <button class="filter-button" type="button" data-filter="matematika" aria-pressed="false">✳ Matematika</button>
+          <button class="filter-button" type="button" data-filter="fisika" aria-pressed="false">↗ Fisika</button>
+        </div>
+
+        <div class="lesson-grid" id="lesson-grid"></div>
+        <p class="empty-state" id="empty-state" hidden>Belum ada misi di sini. Coba pilih kategori lain.</p>
+      </section>
+
+      <section class="lesson-view" id="lesson-view" aria-labelledby="lesson-title" hidden>
+        <button class="back-button" id="back-button" type="button">← Semua misi</button>
+        <div id="lesson-content"></div>
+      </section>
+
+      <section class="kind-note" aria-label="Tentang belajar">
+        <span class="kind-note-icon" aria-hidden="true">♡</span>
+        <p><strong>Di sini salah itu boleh.</strong> Kita cari tahu kenapanya bareng-bareng—bukan cuma hafal rumus.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="#"><span class="brand-mark" aria-hidden="true">rn</span><span>ruang<span class="brand-accent">nalar</span></span></a>
+      <p>Dibuat buat yang pengin ngerti, bukan sekadar menghafal.</p>
+    </footer>
+  </body>
+</html>
