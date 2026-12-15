@@ -135,6 +135,87 @@ const lessons = [
     }
   },
   {
+    id: "perbandingan",
+    subject: "matematika",
+    icon: "🧋",
+    label: "MATEMATIKA",
+    title: "Perbandingan & skala",
+    tagline: "Pakai resep dan peta tanpa salah takaran.",
+    time: "4 menit",
+    level: "Nalar proporsi",
+    intro: "Perbandingan membantu menjaga hubungan antarjumlah tetap sama meski jumlahnya diubah.",
+    story: "Resep teh manis untuk 2 gelas membutuhkan 4 sendok gula. Untuk 6 gelas, berapa sendok gula yang diperlukan?",
+    concept: "Kalikan semua bagian proporsi dengan faktor yang sama. Jumlah gelas 2 menjadi 6, berarti dikalikan 3.",
+    formula: "2 gelas : 4 sendok = 6 gelas : 12 sendok",
+    steps: [
+      "Tentukan faktor perubahannya: 6 ÷ 2 = 3.",
+      "Kalikan gula dengan faktor yang sama: 4 × 3 = 12.",
+      "Jadi untuk 6 gelas diperlukan 12 sendok gula."
+    ],
+    example: "Peta berskala 1 : 100 berarti 1 cm pada peta mewakili 100 cm jarak asli.",
+    quiz: {
+      prompt: "Untuk 3 orang diperlukan 9 bakwan. Berapa bakwan untuk 5 orang jika porsi per orang sama?",
+      choices: ["12 bakwan", "15 bakwan", "18 bakwan", "45 bakwan"],
+      answer: 1,
+      hint: "Satu orang mendapat 9 ÷ 3 = 3 bakwan.",
+      explain: "Benar! Setiap orang mendapat 3 bakwan, jadi 5 orang mendapat 5 × 3 = 15 bakwan."
+    }
+  },
+  {
+    id: "energi",
+    subject: "fisika",
+    icon: "🔋",
+    label: "FISIKA",
+    title: "Energi & daya",
+    tagline: "Bedakan berapa banyak dan seberapa cepat.",
+    time: "4 menit",
+    level: "Usaha & energi",
+    intro: "Energi adalah kemampuan untuk melakukan usaha. Daya menyatakan seberapa cepat energi digunakan.",
+    story: "Dua lampu sama-sama memakai 100 joule, tetapi lampu pertama memakai selama 10 detik dan lampu kedua 20 detik.",
+    concept: "Daya adalah energi dibagi waktu. Makin cepat energi dipakai, makin besar dayanya.",
+    formula: "daya = energi ÷ waktu",
+    steps: [
+      "Gunakan satuan joule untuk energi dan detik untuk waktu.",
+      "Lampu pertama: 100 ÷ 10 = 10 watt.",
+      "Lampu kedua: 100 ÷ 20 = 5 watt."
+    ],
+    example: "Lampu 10 watt menggunakan 10 joule setiap detik.",
+    quiz: {
+      prompt: "Alat menggunakan 300 joule dalam 6 detik. Berapa dayanya?",
+      choices: ["50 watt", "294 watt", "1800 watt", "306 watt"],
+      answer: 0,
+      hint: "Daya = energi ÷ waktu.",
+      explain: "Betul! 300 joule ÷ 6 detik = 50 watt."
+    }
+  },
+  {
+    id: "rata-rata",
+    subject: "matematika",
+    icon: "📊",
+    label: "MATEMATIKA",
+    title: "Rata-rata yang masuk akal",
+    tagline: "Nilai rapor ternyata gampang dilacak.",
+    time: "3 menit",
+    level: "Statistik dasar",
+    intro: "Rata-rata memberi gambaran tunggal dari sekumpulan angka.",
+    story: "Nilai ulanganmu 70, 80, dan 90. Berapa nilai rata-ratamu?",
+    concept: "Jumlahkan semua nilai, lalu bagi dengan banyaknya nilai.",
+    formula: "rata-rata = jumlah nilai ÷ banyak nilai",
+    steps: [
+      "Jumlahkan: 70 + 80 + 90 = 240.",
+      "Ada tiga nilai.",
+      "240 ÷ 3 = 80."
+    ],
+    example: "Rata-rata 80 berarti nilai itu bukan setiap nilai kamu, melainkan gambaran keseluruhan.",
+    quiz: {
+      prompt: "Nilai 60, 70, 80, dan 90. Berapa rata-ratanya?",
+      choices: ["75", "70", "80", "300"],
+      answer: 0,
+      hint: "Jumlahkan keempat nilai, lalu bagi dengan 4.",
+      explain: "Benar! 60 + 70 + 80 + 90 = 300, lalu 300 ÷ 4 = 75."
+    }
+  },
+  {
     id: "gaya",
     subject: "fisika",
     icon: "🛒",
@@ -211,12 +292,14 @@ function renderProgress() {
   const completed = completedLessons.size;
   const total = lessons.length;
   const percentage = (completed / total) * 100;
+  const resetButton = document.querySelector("#reset-progress");
 
   headerCompleted.textContent = String(completed);
   document.querySelector("#header-total").textContent = String(total);
   progressFill.style.width = `${percentage}%`;
   progressTrack.setAttribute("aria-valuemax", String(total));
   progressTrack.setAttribute("aria-valuenow", String(completed));
+  resetButton.hidden = completed === 0;
 
   if (completed === total) {
     progressMessage.textContent = "Semua misi selesai. Keren, kamu terus belajar!";
@@ -364,6 +447,23 @@ function completeLesson() {
   lessonContent.querySelector("#complete-button").textContent = "Misi selesai ✓";
   lessonContent.querySelector("#complete-button").disabled = true;
 }
+
+document.querySelector("#reset-progress").addEventListener("click", () => {
+  if (!window.confirm("Hapus semua progres misi yang sudah selesai?")) {
+    return;
+  }
+
+  completedLessons.clear();
+  const saved = saveProgress();
+  renderProgress();
+  renderCards();
+
+  if (saved) {
+    progressMessage.textContent = "Progres dihapus. Pilih satu misi untuk mulai lagi.";
+  } else {
+    progressMessage.textContent = "Progres sesi dihapus, tetapi penyimpanan perangkat tidak bisa diperbarui.";
+  }
+});
 
 activeFilterButtons.forEach((button) => {
   button.addEventListener("click", () => {
