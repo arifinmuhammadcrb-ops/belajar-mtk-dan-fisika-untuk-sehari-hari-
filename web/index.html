@@ -62,7 +62,7 @@
           </div>
         </div>
         <div class="progress-controls">
-          <div class="progress-track" role="progressbar" aria-label="Progres misi" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0">
+          <div class="progress-track" role="progressbar" aria-label="Progres misi" aria-valuemin="0" aria-valuemax="37" aria-valuenow="0">
             <div class="progress-fill" id="progress-fill"></div>
           </div>
           <button class="reset-progress" id="reset-progress" type="button" hidden>Mulai ulang</button>
@@ -82,6 +82,27 @@
           <button class="filter-button is-active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
           <button class="filter-button" type="button" data-filter="matematika" aria-pressed="false">✳ Matematika</button>
           <button class="filter-button" type="button" data-filter="fisika" aria-pressed="false">↗ Fisika</button>
+          <select class="grade-filter" id="grade-filter" aria-label="Filter jenjang kelas">
+            <option value="semua">Semua kelas</option>
+            <optgroup label="SD">
+              <option value="1">Kelas 1 SD</option>
+              <option value="2">Kelas 2 SD</option>
+              <option value="3">Kelas 3 SD</option>
+              <option value="4">Kelas 4 SD</option>
+              <option value="5">Kelas 5 SD</option>
+              <option value="6">Kelas 6 SD</option>
+            </optgroup>
+            <optgroup label="SMP">
+              <option value="7">Kelas 7 SMP</option>
+              <option value="8">Kelas 8 SMP</option>
+              <option value="9">Kelas 9 SMP</option>
+            </optgroup>
+            <optgroup label="SMA">
+              <option value="10">Kelas 10 SMA</option>
+              <option value="11">Kelas 11 SMA</option>
+              <option value="12">Kelas 12 SMA</option>
+            </optgroup>
+          </select>
           <label class="search-label" for="lesson-search">Cari materi</label>
           <input class="lesson-search" id="lesson-search" type="search" placeholder="Contoh: luas, listrik..." autocomplete="off">
         </div>

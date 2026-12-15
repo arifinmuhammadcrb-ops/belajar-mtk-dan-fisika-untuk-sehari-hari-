@@ -507,6 +507,24 @@ h2 {
   font-size: 0.8rem;
 }
 
+.grade-filter {
+  min-height: 40px;
+  margin-left: auto;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--white);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.grade-filter:focus {
+  border-color: var(--green);
+  outline: 3px solid rgb(36 92 69 / 12%);
+}
+
 .lesson-search:focus {
   border-color: var(--green);
 }
@@ -1003,6 +1021,11 @@ h2 {
   }
 
   .lesson-search {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .grade-filter {
     width: 100%;
     margin-left: 0;
   }

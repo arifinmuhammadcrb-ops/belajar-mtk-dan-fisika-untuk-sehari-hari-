@@ -2,6 +2,7 @@ const lessons = [
   {
     id: "pecahan",
     subject: "matematika",
+    grade: "4",
     icon: "🍕",
     label: "MATEMATIKA",
     title: "Pecahan itu bagian dari sesuatu",
@@ -29,6 +30,7 @@ const lessons = [
   {
     id: "desimal",
     subject: "matematika",
+    grade: "5",
     icon: "🧃",
     label: "MATEMATIKA",
     title: "Desimal itu bagian dari satu",
@@ -56,6 +58,7 @@ const lessons = [
   {
     id: "persentase",
     subject: "matematika",
+    grade: "6",
     icon: "🏷️",
     label: "MATEMATIKA",
     title: "Persentase & diskon",
@@ -83,6 +86,7 @@ const lessons = [
   {
     id: "aljabar",
     subject: "matematika",
+    grade: "7",
     icon: "📦",
     label: "MATEMATIKA",
     title: "PLSV: cari isi kotaknya",
@@ -110,6 +114,7 @@ const lessons = [
   {
     id: "kelajuan",
     subject: "fisika",
+    grade: "7",
     icon: "🚲",
     label: "FISIKA",
     title: "Seberapa cepat kamu melaju?",
@@ -137,6 +142,7 @@ const lessons = [
   {
     id: "perbandingan",
     subject: "matematika",
+    grade: "7",
     icon: "🧋",
     label: "MATEMATIKA",
     title: "Perbandingan & skala",
@@ -164,6 +170,7 @@ const lessons = [
   {
     id: "energi",
     subject: "fisika",
+    grade: "8",
     icon: "🔋",
     label: "FISIKA",
     title: "Energi & daya",
@@ -191,6 +198,7 @@ const lessons = [
   {
     id: "rata-rata",
     subject: "matematika",
+    grade: "8",
     icon: "📊",
     label: "MATEMATIKA",
     title: "Rata-rata yang masuk akal",
@@ -218,6 +226,7 @@ const lessons = [
   {
     id: "luas",
     subject: "matematika",
+    grade: "5",
     icon: "📐",
     label: "MATEMATIKA",
     title: "Luas: berapa banyak ubin?",
@@ -245,6 +254,7 @@ const lessons = [
   {
     id: "volume",
     subject: "matematika",
+    grade: "6",
     icon: "📦",
     label: "MATEMATIKA",
     title: "Volume kotak dan kardus",
@@ -272,6 +282,7 @@ const lessons = [
   {
     id: "peluang",
     subject: "matematika",
+    grade: "10",
     icon: "🎲",
     label: "MATEMATIKA",
     title: "Peluang: seberapa mungkin?",
@@ -299,6 +310,7 @@ const lessons = [
   {
     id: "suhu",
     subject: "fisika",
+    grade: "7",
     icon: "🌡️",
     label: "FISIKA",
     title: "Suhu dan perubahan panas",
@@ -326,6 +338,7 @@ const lessons = [
   {
     id: "tekanan",
     subject: "fisika",
+    grade: "8",
     icon: "👟",
     label: "FISIKA",
     title: "Tekanan: gaya pada permukaan",
@@ -353,6 +366,7 @@ const lessons = [
   {
     id: "listrik",
     subject: "fisika",
+    grade: "9",
     icon: "💡",
     label: "FISIKA",
     title: "Arus, tegangan, dan hambatan",
@@ -378,8 +392,405 @@ const lessons = [
     }
   },
   {
+    id: "bilangan-sd",
+    subject: "matematika",
+    grade: "1",
+    icon: "🔢",
+    label: "MATEMATIKA",
+    title: "Mengenal bilangan",
+    tagline: "Hitung benda dan kenali angka 1 sampai 20.",
+    time: "3 menit",
+    level: "Dasar SD",
+    intro: "Bilangan digunakan untuk menyatakan banyaknya benda.",
+    story: "Di meja ada 3 pensil, lalu ditambah 2 pensil.",
+    concept: "Bilangan membantu kita membandingkan dan menghitung benda.",
+    formula: "3 benda + 2 benda = 5 benda",
+    steps: ["Angka menunjukkan jumlah.", "Urutkan mulai dari angka 1.", "Bandingkan jumlah dua kelompok."],
+    example: "Kelompok 5 apel lebih banyak daripada kelompok 3 apel.",
+    quiz: { prompt: "Ada 4 kelereng ditambah 3 kelereng. Berapa semuanya?", choices: ["6", "7", "8", "9"], answer: 1, hint: "Hitung satu per satu mulai dari 4.", explain: "Benar! 4 + 3 = 7." }
+  },
+  {
+    id: "penjumlahan-sd",
+    subject: "matematika",
+    grade: "1",
+    icon: "➕",
+    label: "MATEMATIKA",
+    title: "Penjumlahan dengan gambar",
+    tagline: "Gabungkan benda untuk belajar tambah.",
+    time: "3 menit",
+    level: "Dasar SD",
+    intro: "Penjumlahan berarti menggabungkan dua kelompok menjadi satu.",
+    story: "Ada 2 jeruk di keranjang merah dan 4 jeruk di keranjang biru.",
+    concept: "Kita menambahkan banyaknya benda dari kedua kelompok.",
+    formula: "2 + 4 = 6",
+    steps: ["Hitung kelompok pertama.", "Hitung kelompok kedua.", "Gabungkan lalu hitung semua."],
+    example: "2 pensil + 5 pensil = 7 pensil.",
+    quiz: { prompt: "Berapa hasil 5 + 4?", choices: ["8", "9", "10", "7"], answer: 1, hint: "Mulai dari 5 lalu hitung empat langkah.", explain: "Benar! 5 + 4 = 9." }
+  },
+  {
+    id: "pengurangan-sd",
+    subject: "matematika",
+    grade: "2",
+    icon: "➖",
+    label: "MATEMATIKA",
+    title: "Pengurangan dan sisa",
+    tagline: "Cari tahu berapa yang tersisa.",
+    time: "3 menit",
+    level: "Dasar SD",
+    intro: "Pengurangan digunakan untuk mencari sisa atau selisih.",
+    story: "Mila punya 8 permen. Ia memberi 3 kepada teman.",
+    concept: "Kurangi jumlah awal dengan yang diambil atau diberikan.",
+    formula: "8 - 3 = 5",
+    steps: ["Tulis jumlah awal.", "Kurangi yang diberikan.", "Hasilnya adalah sisanya."],
+    example: "10 pensil - 6 pensil = 4 pensil tersisa.",
+    quiz: { prompt: "Berapa hasil 12 - 5?", choices: ["6", "7", "8", "17"], answer: 1, hint: "Hitung mundur lima langkah dari 12.", explain: "Benar! 12 - 5 = 7." }
+  },
+  {
+    id: "perkalian-sd",
+    subject: "matematika",
+    grade: "2",
+    icon: "✖️",
+    label: "MATEMATIKA",
+    title: "Perkalian sebagai penjumlahan berulang",
+    tagline: "Kelompok-kelompok yang sama lebih cepat dihitung.",
+    time: "4 menit",
+    level: "Dasar SD",
+    intro: "Perkalian menjumlahkan kelompok dengan ukuran yang sama berulang kali.",
+    story: "Ada 3 piring, masing-masing berisi 4 buah.",
+    concept: "3 kelompok berisi 4 sama artinya 3 × 4.",
+    formula: "3 × 4 = 4 + 4 + 4",
+    steps: ["Hitung isi satu kelompok.", "Hitung banyak kelompok.", "Kalikan keduanya."],
+    example: "5 × 2 = 2 + 2 + 2 + 2 + 2 = 10.",
+    quiz: { prompt: "Berapa 4 × 3?", choices: ["7", "12", "9", "16"], answer: 1, hint: "Tiga ditambah tiga ditambah tiga ditambah tiga.", explain: "Benar! 4 × 3 = 12." }
+  },
+  {
+    id: "pembagian-sd",
+    subject: "matematika",
+    grade: "3",
+    icon: "➗",
+    label: "MATEMATIKA",
+    title: "Pembagian menjadi bagian sama",
+    tagline: "Bagi kue agar setiap orang mendapat sama.",
+    time: "4 menit",
+    level: "Dasar SD",
+    intro: "Pembagian membagi jumlah menjadi kelompok-kelompok sama besar.",
+    story: "12 permen dibagikan kepada 3 anak sama banyak.",
+    concept: "Jumlah permen dibagi banyak anak menghasilkan isi setiap anak.",
+    formula: "12 ÷ 3 = 4",
+    steps: ["Tulis jumlah semua benda.", "Tentukan banyak penerima.", "Bagikan sampai habis sama rata."],
+    example: "20 kelereng dibagi 5 kotak = 4 kelereng tiap kotak.",
+    quiz: { prompt: "18 dibagi 3 hasilnya…", choices: ["5", "6", "7", "9"], answer: 1, hint: "Berapa kali 3 menghasilkan 18?", explain: "Benar! 3 × 6 = 18, jadi 18 ÷ 3 = 6." }
+  },
+  {
+    id: "pengukuran-sd",
+    subject: "matematika",
+    grade: "3",
+    icon: "📏",
+    label: "MATEMATIKA",
+    title: "Panjang, berat, dan waktu",
+    tagline: "Kenali satuan yang dipakai setiap hari.",
+    time: "4 menit",
+    level: "Dasar SD",
+    intro: "Pengukuran membandingkan benda dengan satuan yang seragam.",
+    story: "Panjang meja diukur memakai meter, berat beras memakai kilogram, dan lama belajar memakai jam.",
+    concept: "Pilih satuan yang sesuai dengan besaran yang diukur.",
+    formula: "1 m = 100 cm; 1 kg = 1.000 g",
+    steps: ["Tentukan apa yang diukur.", "Pilih satuan yang tepat.", "Gunakan alat ukur dan baca hasilnya."],
+    example: "1 jam = 60 menit.",
+    quiz: { prompt: "2 meter sama dengan…", choices: ["20 cm", "200 cm", "2 cm", "2.000 cm"], answer: 1, hint: "Satu meter sama dengan seratus sentimeter.", explain: "Benar! 2 × 100 = 200 cm." }
+  },
+  {
+    id: "keliling-sd",
+    subject: "matematika",
+    grade: "4",
+    icon: "⬛",
+    label: "MATEMATIKA",
+    title: "Keliling bangun datar",
+    tagline: "Hitung panjang tepi suatu bentuk.",
+    time: "4 menit",
+    level: "Dasar SD",
+    intro: "Keliling adalah jumlah panjang semua sisi pada tepi bangun.",
+    story: "Sebidang taman persegi panjang memiliki panjang 8 m dan lebar 5 m.",
+    concept: "Untuk persegi panjang, jumlahkan panjang dua sisi dan lebar dua sisi.",
+    formula: "keliling = 2 × (panjang + lebar)",
+    steps: ["Catat panjang dan lebar.", "Jumlahkan keduanya.", "Kalikan hasilnya dengan 2."],
+    example: "Keliling taman = 2 × (8 + 5) = 26 m.",
+    quiz: { prompt: "Persegi panjang berukuran 6 cm × 4 cm kelilingnya…", choices: ["10 cm", "20 cm", "24 cm", "12 cm"], answer: 1, hint: "Gunakan 2 × (6 + 4).", explain: "Benar! 2 × 10 = 20 cm." }
+  },
+  {
+    id: "bilangan-bulat",
+    subject: "matematika",
+    grade: "7",
+    icon: "🌡️",
+    label: "MATEMATIKA",
+    title: "Bilangan bulat",
+    tagline: "Positif, negatif, nol, dan garis bilangan.",
+    time: "4 menit",
+    level: "SMP",
+    intro: "Bilangan bulat mencakup nol, bilangan positif, dan bilangan negatif.",
+    story: "Suhu 3°C turun 8°C menjadi −5°C.",
+    concept: "Pada garis bilangan, ke kanan makin besar dan ke kiri makin kecil.",
+    formula: "3 - 8 = -5",
+    steps: ["Mulai dari 3.", "Turun 8 langkah ke kiri.", "Hasilnya −5."],
+    example: "−4 lebih kecil daripada −1.",
+    quiz: { prompt: "Berapa 5 + (−8)?", choices: ["13", "−3", "3", "−13"], answer: 1, hint: "Tambah negatif berarti bergerak ke kiri pada garis bilangan.", explain: "Benar! 5 + (−8) = −3." }
+  },
+  {
+    id: "fpb-kpk",
+    subject: "matematika",
+    grade: "7",
+    icon: "🧩",
+    label: "MATEMATIKA",
+    title: "FPB dan KPK",
+    tagline: "Temukan pembagi atau kelipatan bersama.",
+    time: "4 menit",
+    level: "SMP",
+    intro: "FPB adalah faktor bersama terbesar; KPK adalah kelipatan bersama terkecil.",
+    story: "Lampu A menyala tiap 4 detik dan lampu B tiap 6 detik.",
+    concept: "KPK membantu mencari kapan dua pola bertemu lagi.",
+    formula: "KPK(4, 6) = 12",
+    steps: ["Daftar kelipatan 4 dan 6.", "Cari kelipatan terkecil yang sama.", "Untuk 4 dan 6, hasilnya 12."],
+    example: "FPB(12, 18) = 6.",
+    quiz: { prompt: "KPK dari 3 dan 5 adalah…", choices: ["8", "15", "30", "10"], answer: 1, hint: "Cari kelipatan terkecil yang sama.", explain: "Benar! Kelipatan bersama terkecil 3 dan 5 adalah 15." }
+  },
+  {
+    id: "persamaan-kuadrat",
+    subject: "matematika",
+    grade: "9",
+    icon: "〽️",
+    label: "MATEMATIKA",
+    title: "Persamaan kuadrat",
+    tagline: "Temukan akar persamaan berpangkat dua.",
+    time: "5 menit",
+    level: "SMP",
+    intro: "Persamaan kuadrat memiliki bentuk ax² + bx + c = 0.",
+    story: "Untuk x² − 5x + 6 = 0, kita mencari nilai x yang membuat persamaan bernilai nol.",
+    concept: "Faktorkan menjadi dua kurung, lalu samakan setiap faktor dengan nol.",
+    formula: "(x - 2)(x - 3) = 0",
+    steps: ["Cari dua angka yang dijumlahkan −5.", "Angka itu dikalikan menghasilkan 6.", "Akarnya adalah x = 2 atau x = 3."],
+    example: "Cek x = 2: 4 − 10 + 6 = 0.",
+    quiz: { prompt: "Akar persamaan x² − 9 = 0 adalah…", choices: ["x = 9", "x = ±3", "x = 0", "x = ±9"], answer: 1, hint: "Gunakan x² = 9.", explain: "Benar! x = 3 atau x = −3." }
+  },
+  {
+    id: "eksponen",
+    subject: "matematika",
+    grade: "10",
+    icon: "🧮",
+    label: "MATEMATIKA",
+    title: "Eksponen dan pangkat",
+    tagline: "Perkalian berulang ditulis lebih ringkas.",
+    time: "4 menit",
+    level: "SMA",
+    intro: "Eksponen menyatakan perkalian berulang dari bilangan pokok.",
+    story: "2³ berarti 2 × 2 × 2.",
+    concept: "Pangkat menunjukkan berapa kali bilangan pokok dikalikan.",
+    formula: "a^m × a^n = a^(m+n)",
+    steps: ["Basis yang sama dapat digabung.", "Jika dikali, pangkat dijumlahkan.", "2² × 2³ = 2⁵."],
+    example: "2⁵ = 32.",
+    quiz: { prompt: "Berapa hasil 2³ × 2²?", choices: ["2⁵", "2⁶", "4⁵", "2¹"], answer: 0, hint: "Jumlahkan pangkat saat basis sama dikalikan.", explain: "Benar! 2³ × 2² = 2³⁺² = 2⁵." }
+  },
+  {
+    id: "logaritma",
+    subject: "matematika",
+    grade: "10",
+    icon: "📈",
+    label: "MATEMATIKA",
+    title: "Logaritma",
+    tagline: "Tanya pangkat yang dibutuhkan.",
+    time: "5 menit",
+    level: "SMA",
+    intro: "Logaritma adalah kebalikan dari eksponen.",
+    story: "Karena 10² = 100, maka logaritma basis 10 dari 100 adalah 2.",
+    concept: "Jika b^x = y, maka log_b(y) = x.",
+    formula: "log₁₀(100) = 2",
+    steps: ["Tentukan basis logaritma.", "Cari pangkat yang menghasilkan bilangan.", "Untuk 10² = 100, hasilnya 2."],
+    example: "log₂(8) = 3.",
+    quiz: { prompt: "Berapa log₂(16)?", choices: ["2", "3", "4", "8"], answer: 2, hint: "Cari pangkat n agar 2ⁿ = 16.", explain: "Benar! 2⁴ = 16, jadi log₂(16) = 4." }
+  },
+  {
+    id: "fungsi",
+    subject: "matematika",
+    grade: "10",
+    icon: "↔️",
+    label: "MATEMATIKA",
+    title: "Fungsi dan pemetaan",
+    tagline: "Setiap masukan mempunyai satu keluaran.",
+    time: "4 menit",
+    level: "SMA",
+    intro: "Fungsi menghubungkan setiap nilai input dengan tepat satu nilai output.",
+    story: "Fungsi f(x) = 2x + 1 mengubah nilai x menjadi 2 kali x ditambah 1.",
+    concept: "Masukkan nilai x untuk mendapat nilai y.",
+    formula: "f(x) = 2x + 1",
+    steps: ["Pilih nilai x.", "Kalikan dengan 2.", "Tambahkan 1 untuk mendapat f(x)."],
+    example: "f(3) = 2(3) + 1 = 7.",
+    quiz: { prompt: "Jika f(x) = 3x − 2, berapa f(4)?", choices: ["10", "12", "14", "8"], answer: 0, hint: "Kalikan 4 dengan 3, lalu kurangi 2.", explain: "Benar! f(4) = 12 − 2 = 10." }
+  },
+  {
+    id: "trigonometri",
+    subject: "matematika",
+    grade: "10",
+    icon: "📐",
+    label: "MATEMATIKA",
+    title: "Perbandingan trigonometri",
+    tagline: "Hubungkan sudut dengan sisi segitiga.",
+    time: "5 menit",
+    level: "SMA",
+    intro: "Sinus, cosinus, dan tangen membandingkan sisi-sisi segitiga siku-siku.",
+    story: "Pada segitiga siku-siku, sinus sudut adalah depan dibagi miring.",
+    concept: "Pilih sisi yang berhadapan dan sisi miring sesuai sudut.",
+    formula: "sin θ = depan/miring",
+    steps: ["Tentukan sudut yang dipakai.", "Tandai sisi depan dan miring.", "Gunakan rumus perbandingan yang sesuai."],
+    example: "sin 30° = 1/2.",
+    quiz: { prompt: "Pada segitiga siku-siku, sin θ =…", choices: ["depan/miring", "samping/depan", "miring/samping", "depan/samping"], answer: 0, hint: "Sinus selalu menggunakan sisi depan dibagi sisi miring.", explain: "Benar! sin θ = sisi depan dibagi sisi miring." }
+  },
+  {
+    id: "vektor",
+    subject: "matematika",
+    grade: "10",
+    icon: "↗️",
+    label: "MATEMATIKA",
+    title: "Vektor di bidang",
+    tagline: "Gabungkan arah dan besar.",
+    time: "5 menit",
+    level: "SMA",
+    intro: "Vektor memiliki besar dan arah, berbeda dengan skalar yang hanya memiliki besar.",
+    story: "Vektor u = (3, 2) bergerak 3 satuan ke kanan dan 2 satuan ke atas.",
+    concept: "Penjumlahan vektor dilakukan komponen per komponen.",
+    formula: "(a, b) + (c, d) = (a+c, b+d)",
+    steps: ["Jumlahkan komponen x.", "Jumlahkan komponen y.", "Jangan mencampur komponen yang berbeda."],
+    example: "(3, 2) + (1, 4) = (4, 6).",
+    quiz: { prompt: "Hasil (2, 5) + (3, −1) adalah…", choices: ["(5, 4)", "(−1, 6)", "(6, 5)", "(5, −6)"], answer: 0, hint: "Jumlahkan x dengan x dan y dengan y.", explain: "Benar! (2+3, 5−1) = (5, 4)." }
+  },
+  {
+    id: "limit",
+    subject: "matematika",
+    grade: "11",
+    icon: "♾️",
+    label: "MATEMATIKA",
+    title: "Limit fungsi",
+    tagline: "Lihat nilai yang didekati fungsi.",
+    time: "5 menit",
+    level: "SMA",
+    intro: "Limit menjelaskan nilai yang didekati oleh suatu fungsi saat input mendekati angka tertentu.",
+    story: "Saat x mendekati 2, fungsi f(x) = x + 3 mendekati 5.",
+    concept: "Limit tidak selalu bergantung pada nilai fungsi tepat di titik itu.",
+    formula: "lim(x→2) (x + 3) = 5",
+    steps: ["Substitusikan nilai pendekatan.", "Jika hasil wajar, itulah nilainya.", "Jika bentuk tak tentu, gunakan penyederhanaan."],
+    example: "lim(x→3) 2x = 6.",
+    quiz: { prompt: "Berapa lim(x→4) (x + 1)?", choices: ["3", "4", "5", "6"], answer: 2, hint: "Substitusikan x = 4.", explain: "Benar! 4 + 1 = 5." }
+  },
+  {
+    id: "turunan",
+    subject: "matematika",
+    grade: "11",
+    icon: "📉",
+    label: "MATEMATIKA",
+    title: "Turunan sebagai laju perubahan",
+    tagline: "Cari seberapa cepat sesuatu berubah.",
+    time: "5 menit",
+    level: "SMA",
+    intro: "Turunan mengukur laju perubahan suatu fungsi.",
+    story: "Jika jarak adalah s(t) = t², kecepatannya adalah turunan s(t).",
+    concept: "Turunan xⁿ adalah n·xⁿ⁻¹.",
+    formula: "d/dx(x²) = 2x",
+    steps: ["Kalikan pangkat dengan koefisien.", "Kurangi pangkat dengan satu.", "Konstanta turunannya nol."],
+    example: "Turunan 3x² adalah 6x.",
+    quiz: { prompt: "Turunan dari f(x) = x³ adalah…", choices: ["3x²", "x²", "3x", "x³"], answer: 0, hint: "Turunkan pangkat 3 menjadi koefisien, lalu kurangi pangkat satu.", explain: "Benar! d/dx(x³) = 3x²." }
+  },
+  {
+    id: "integral",
+    subject: "matematika",
+    grade: "12",
+    icon: "∫",
+    label: "MATEMATIKA",
+    title: "Integral dan luas di bawah kurva",
+    tagline: "Jumlahkan perubahan secara kontinu.",
+    time: "5 menit",
+    level: "SMA",
+    intro: "Integral dapat digunakan untuk mencari luas daerah atau menjumlahkan banyak potongan kecil.",
+    story: "Integral x dx menghasilkan setengah kuadrat x ditambah konstanta.",
+    concept: "Integral tak tentu adalah kebalikan dari turunan.",
+    formula: "∫ x dx = x²/2 + C",
+    steps: ["Tambahkan 1 pada pangkat.", "Bagi dengan pangkat yang baru.", "Tambahkan konstanta C."],
+    example: "Turunan x²/2 adalah x.",
+    quiz: { prompt: "Integral tak tentu dari 2x adalah…", choices: ["x² + C", "2 + C", "x + C", "x²/2 + C"], answer: 0, hint: "Naikkan pangkat x, lalu bagi dengan pangkat baru.", explain: "Benar! ∫2x dx = x² + C." }
+  },
+  {
+    id: "usaha-smp",
+    subject: "fisika",
+    grade: "8",
+    icon: "🛠️",
+    label: "FISIKA",
+    title: "Usaha dan energi",
+    tagline: "Gaya yang digunakan untuk memindahkan benda.",
+    time: "4 menit",
+    level: "SMP",
+    intro: "Usaha terjadi bila gaya menyebabkan benda berpindah sejauh tertentu.",
+    story: "Kotak ditarik dengan gaya 10 N sejauh 2 meter.",
+    concept: "Jika arah gaya dan perpindahan sejajar, usaha adalah gaya dikali perpindahan.",
+    formula: "usaha = gaya × perpindahan",
+    steps: ["Gaya = 10 N.", "Perpindahan = 2 m.", "Usaha = 10 × 2 = 20 joule."],
+    example: "Satuan usaha adalah joule.",
+    quiz: { prompt: "Gaya 15 N memindahkan benda sejauh 3 m. Berapa usaha?", choices: ["45 J", "18 J", "5 J", "30 J"], answer: 0, hint: "Kalikan gaya dengan perpindahan.", explain: "Benar! 15 N × 3 m = 45 J." }
+  },
+  {
+    id: "momentum",
+    subject: "fisika",
+    grade: "10",
+    icon: "🏎️",
+    label: "FISIKA",
+    title: "Momentum",
+    tagline: "Ukuran kesulitan menghentikan benda bergerak.",
+    time: "4 menit",
+    level: "SMA",
+    intro: "Momentum adalah hasil kali massa dan kecepatan.",
+    story: "Mobil bermassa 1.000 kg bergerak 20 m/s.",
+    concept: "Benda bermassa besar atau bergerak cepat memiliki momentum besar.",
+    formula: "p = m × v",
+    steps: ["Catat massa.", "Catat kecepatan.", "Kalikan kedua besaran."],
+    example: "p = 1.000 × 20 = 20.000 kg·m/s.",
+    quiz: { prompt: "Benda bermassa 5 kg bergerak 4 m/s. Momentum…", choices: ["20 kg·m/s", "9 kg·m/s", "1 kg·m/s", "0,8 kg·m/s"], answer: 0, hint: "Gunakan p = m × v.", explain: "Benar! 5 × 4 = 20 kg·m/s." }
+  },
+  {
+    id: "gelombang",
+    subject: "fisika",
+    grade: "11",
+    icon: "〰️",
+    label: "FISIKA",
+    title: "Gelombang dan frekuensi",
+    tagline: "Hubungkan cepat rambat, panjang, dan frekuensi gelombang.",
+    time: "5 menit",
+    level: "SMA",
+    intro: "Gelombang membawa energi tanpa memindahkan materi secara keseluruhan.",
+    story: "Gelombang memiliki panjang gelombang 2 m dan frekuensi 5 Hz.",
+    concept: "Cepat rambat gelombang adalah panjang gelombang dikali frekuensi.",
+    formula: "v = λ × f",
+    steps: ["λ = 2 m.", "f = 5 Hz.", "v = 2 × 5 = 10 m/s."],
+    example: "Gelombang bunyi dan cahaya adalah contoh gelombang.",
+    quiz: { prompt: "λ = 3 m dan f = 4 Hz. Berapa cepat rambat?", choices: ["12 m/s", "7 m/s", "1 m/s", "34 m/s"], answer: 0, hint: "Kalikan panjang gelombang dengan frekuensi.", explain: "Benar! 3 × 4 = 12 m/s." }
+  },
+  {
+    id: "optik",
+    subject: "fisika",
+    grade: "11",
+    icon: "🔍",
+    label: "FISIKA",
+    title: "Cahaya dan lensa",
+    tagline: "Pahami pembiasan dan bayangan.",
+    time: "5 menit",
+    level: "SMA",
+    intro: "Cahaya dapat dipantulkan dan dibiaskan saat melewati medium berbeda.",
+    story: "Lensa cembung dapat mengumpulkan berkas cahaya.",
+    concept: "Lensa cembung dapat membentuk bayangan nyata atau maya tergantung posisi benda.",
+    formula: "1/f = 1/s + 1/s'",
+    steps: ["Tentukan jarak benda s.", "Tentukan jarak fokus f.", "Gunakan persamaan lensa untuk mencari bayangan s'."],
+    example: "Kaca pembesar menggunakan lensa cembung.",
+    quiz: { prompt: "Lensa cembung dikenal dapat…", choices: ["mengumpulkan cahaya", "menghamburkan cahaya", "menghilangkan cahaya", "membekukan cahaya"], answer: 0, hint: "Berat pusat bayangan cahaya ke satu titik.", explain: "Benar! Lensa cembung mengumpulkan cahaya." }
+  },
+  {
     id: "gaya",
     subject: "fisika",
+    grade: "8",
     icon: "🛒",
     label: "FISIKA",
     title: "Dorongan, massa, dan percepatan",
@@ -410,6 +821,7 @@ const storageKey = "ruang-nalar-selesai-v1";
 const grid = document.querySelector("#lesson-grid");
 const emptyState = document.querySelector("#empty-state");
 const lessonSearch = document.querySelector("#lesson-search");
+const gradeFilter = document.querySelector("#grade-filter");
 const catalog = document.querySelector("#materi");
 const lessonView = document.querySelector("#lesson-view");
 const lessonContent = document.querySelector("#lesson-content");
@@ -419,6 +831,7 @@ const progressMessage = document.querySelector("#progress-message");
 const headerCompleted = document.querySelector("#header-completed");
 const activeFilterButtons = document.querySelectorAll("[data-filter]");
 let activeFilter = "semua";
+let activeGrade = "semua";
 let searchQuery = "";
 let activeLesson = null;
 let answeredCorrectly = false;
@@ -474,11 +887,23 @@ function renderProgress() {
   }
 }
 
+function formatGrade(grade) {
+  const number = Number(grade);
+  if (number <= 6) {
+    return `Kelas ${number} SD`;
+  }
+  if (number <= 9) {
+    return `Kelas ${number} SMP`;
+  }
+  return `Kelas ${number} SMA`;
+}
+
 function renderCards() {
   const visibleLessons = lessons.filter(
     (lesson) =>
       (activeFilter === "semua" || lesson.subject === activeFilter) &&
-      [lesson.title, lesson.tagline, lesson.level, lesson.intro, lesson.subject]
+      (activeGrade === "semua" || lesson.grade === activeGrade) &&
+      [lesson.title, lesson.tagline, lesson.level, lesson.intro, lesson.subject, lesson.grade]
         .join(" ")
         .toLocaleLowerCase("id")
         .includes(searchQuery)
@@ -496,7 +921,7 @@ function renderCards() {
           <h3>${lesson.title}</h3>
           <p>${lesson.tagline}</p>
           <span class="card-footer">
-            <span>${lesson.time} · ${lesson.level}</span>
+            <span>${lesson.time} · ${formatGrade(lesson.grade)}</span>
             <span class="${done ? "card-done" : "card-cta"}">${done ? "✓ Selesai" : "Mulai →"}</span>
           </span>
         </button>
@@ -522,7 +947,7 @@ function renderLesson(lesson) {
       <div class="lesson-meta">
         <span class="${lesson.subject === "fisika" ? "meta-physics" : ""}">${lesson.label}</span>
         <span>${lesson.time}</span>
-        <span>${lesson.level}</span>
+        <span>${formatGrade(lesson.grade)}</span>
       </div>
       <h1 class="lesson-title" id="lesson-title" tabindex="-1">${lesson.title}</h1>
       <p class="lesson-intro">${lesson.intro}</p>
@@ -651,6 +1076,11 @@ activeFilterButtons.forEach((button) => {
 
 lessonSearch.addEventListener("input", () => {
   searchQuery = lessonSearch.value.trim().toLocaleLowerCase("id");
+  renderCards();
+});
+
+gradeFilter.addEventListener("change", () => {
+  activeGrade = gradeFilter.value;
   renderCards();
 });
 
