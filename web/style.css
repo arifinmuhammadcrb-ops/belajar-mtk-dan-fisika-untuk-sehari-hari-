@@ -482,6 +482,35 @@ h2 {
   background: var(--green);
 }
 
+.search-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.lesson-search {
+  min-width: 220px;
+  min-height: 40px;
+  margin-left: auto;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--white);
+  font: inherit;
+  font-size: 0.8rem;
+}
+
+.lesson-search:focus {
+  border-color: var(--green);
+}
+
 .lesson-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -971,6 +1000,11 @@ h2 {
 
   .section-aside {
     margin-top: 0.5rem;
+  }
+
+  .lesson-search {
+    width: 100%;
+    margin-left: 0;
   }
 
   .lesson-grid {

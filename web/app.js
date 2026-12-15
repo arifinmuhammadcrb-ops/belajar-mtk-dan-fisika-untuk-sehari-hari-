@@ -216,6 +216,168 @@ const lessons = [
     }
   },
   {
+    id: "luas",
+    subject: "matematika",
+    icon: "📐",
+    label: "MATEMATIKA",
+    title: "Luas: berapa banyak ubin?",
+    tagline: "Ukur lantai kamar tanpa menebak-nebak.",
+    time: "3 menit",
+    level: "Bangun datar",
+    intro: "Luas mengukur seberapa besar permukaan yang tertutup, misalnya lantai atau meja.",
+    story: "Lantai kamar berbentuk persegi panjang dengan panjang 4 meter dan lebar 3 meter.",
+    concept: "Untuk persegi panjang, luas didapat dengan mengalikan panjang dan lebar. Satuannya menjadi satuan persegi.",
+    formula: "luas = panjang × lebar",
+    steps: [
+      "Panjang lantai = 4 meter.",
+      "Lebarnya = 3 meter.",
+      "Luas = 4 × 3 = 12 meter persegi."
+    ],
+    example: "Lantai seluas 12 m² dapat ditutupi 12 ubin berukuran 1 m².",
+    quiz: {
+      prompt: "Meja panjangnya 5 m dan lebarnya 4 m. Berapa luas permukaannya?",
+      choices: ["9 m²", "20 m²", "18 m²", "20 m"],
+      answer: 1,
+      hint: "Kalikan panjang dengan lebar dan tulis satuannya dalam meter persegi.",
+      explain: "Betul! 5 m × 4 m = 20 m²."
+    }
+  },
+  {
+    id: "volume",
+    subject: "matematika",
+    icon: "📦",
+    label: "MATEMATIKA",
+    title: "Volume kotak dan kardus",
+    tagline: "Cari tahu berapa banyak barang yang muat.",
+    time: "4 menit",
+    level: "Bangun ruang",
+    intro: "Volume menyatakan ruang yang bisa diisi oleh sebuah benda tiga dimensi.",
+    story: "Kardus berbentuk balok punya panjang 4 cm, lebar 3 cm, dan tinggi 2 cm.",
+    concept: "Volume balok adalah hasil kali panjang, lebar, dan tinggi. Satuan panjang menjadi satuan kubik.",
+    formula: "volume = panjang × lebar × tinggi",
+    steps: [
+      "Kalikan panjang dan lebar: 4 × 3 = 12 cm².",
+      "Kalikan hasilnya dengan tinggi: 12 × 2 = 24.",
+      "Jadi volume kardus adalah 24 cm³."
+    ],
+    example: "Kubus sisi 1 cm volumenya 1 cm³; kardus tadi muat setara 24 kubus seperti itu.",
+    quiz: {
+      prompt: "Balok berukuran 5 cm × 2 cm × 3 cm. Berapa volumenya?",
+      choices: ["10 cm³", "30 cm³", "30 cm²", "15 cm³"],
+      answer: 1,
+      hint: "Kalikan ketiga ukuran: panjang × lebar × tinggi.",
+      explain: "Benar! 5 × 2 × 3 = 30 cm³."
+    }
+  },
+  {
+    id: "peluang",
+    subject: "matematika",
+    icon: "🎲",
+    label: "MATEMATIKA",
+    title: "Peluang: seberapa mungkin?",
+    tagline: "Tebak hasil dadu dengan alasan yang masuk akal.",
+    time: "4 menit",
+    level: "Kemungkinan",
+    intro: "Peluang menggambarkan seberapa mungkin suatu kejadian terjadi.",
+    story: "Di dalam kantong ada 3 kelereng merah dan 2 kelereng biru. Kamu mengambil satu tanpa melihat.",
+    concept: "Jika semua hasil sama mungkin, peluang kejadian adalah jumlah hasil yang diinginkan dibagi jumlah semua hasil.",
+    formula: "peluang = hasil yang diinginkan ÷ semua hasil",
+    steps: [
+      "Jumlah seluruh kelereng = 3 + 2 = 5.",
+      "Ada 3 kelereng merah.",
+      "Peluang mengambil merah = 3/5."
+    ],
+    example: "Peluang 1 berarti pasti terjadi; peluang 0 berarti mustahil terjadi.",
+    quiz: {
+      prompt: "Sebuah koin punya sisi angka dan gambar. Peluang mendapat sisi angka adalah…",
+      choices: ["1/4", "1/2", "1", "2"],
+      answer: 1,
+      hint: "Ada satu sisi angka dari dua sisi yang sama mungkin.",
+      explain: "Betul! Peluangnya 1 dari 2 sisi, yaitu 1/2."
+    }
+  },
+  {
+    id: "suhu",
+    subject: "fisika",
+    icon: "🌡️",
+    label: "FISIKA",
+    title: "Suhu dan perubahan panas",
+    tagline: "Baca termometer dan bandingkan suhu.",
+    time: "3 menit",
+    level: "Kalor",
+    intro: "Suhu memberi tahu seberapa panas atau dingin suatu benda, sedangkan kalor adalah energi yang berpindah karena perbedaan suhu.",
+    story: "Teh bersuhu 70°C dibiarkan hingga menjadi 40°C. Teh kehilangan energi panas ke lingkungan yang lebih dingin.",
+    concept: "Kalor berpindah dari benda bersuhu lebih tinggi ke benda bersuhu lebih rendah sampai keduanya makin mendekati suhu seimbang.",
+    formula: "perubahan suhu = suhu akhir − suhu awal",
+    steps: [
+      "Suhu awal teh = 70°C.",
+      "Suhu akhirnya = 40°C.",
+      "Perubahannya 40 − 70 = −30°C, artinya suhu turun 30°C."
+    ],
+    example: "Air membeku pada 0°C dalam tekanan normal.",
+    quiz: {
+      prompt: "Suhu ruangan naik dari 24°C menjadi 29°C. Berapa kenaikannya?",
+      choices: ["5°C", "53°C", "−5°C", "29°C"],
+      answer: 0,
+      hint: "Kurangi suhu awal dari suhu akhir.",
+      explain: "Benar! 29°C − 24°C = 5°C."
+    }
+  },
+  {
+    id: "tekanan",
+    subject: "fisika",
+    icon: "👟",
+    label: "FISIKA",
+    title: "Tekanan: gaya pada permukaan",
+    tagline: "Kenapa sepatu hak terasa lebih menekan?",
+    time: "4 menit",
+    level: "Gaya & tekanan",
+    intro: "Tekanan menunjukkan seberapa besar gaya yang bekerja pada setiap luas permukaan.",
+    story: "Gaya tubuh yang sama terasa lebih menekan saat bertumpu pada ujung sepatu yang kecil daripada sol yang lebar.",
+    concept: "Untuk gaya yang sama, bidang sentuh lebih kecil menghasilkan tekanan lebih besar.",
+    formula: "tekanan = gaya ÷ luas bidang (P = F/A)",
+    steps: [
+      "Gaya diukur dalam newton (N).",
+      "Luas bidang diukur dalam meter persegi (m²).",
+      "Satuan tekanan adalah pascal (Pa), setara dengan N/m²."
+    ],
+    example: "Gaya 100 N pada bidang 0,02 m² menghasilkan tekanan 5.000 Pa.",
+    quiz: {
+      prompt: "Gaya 120 N bekerja pada bidang seluas 0,04 m². Berapa tekanannya?",
+      choices: ["3.000 Pa", "4.800 Pa", "120,04 Pa", "480 Pa"],
+      answer: 0,
+      hint: "Bagi gaya dengan luas: 120 ÷ 0,04.",
+      explain: "Betul! 120 N ÷ 0,04 m² = 3.000 Pa."
+    }
+  },
+  {
+    id: "listrik",
+    subject: "fisika",
+    icon: "💡",
+    label: "FISIKA",
+    title: "Arus, tegangan, dan hambatan",
+    tagline: "Kenalan dengan listrik lewat baterai dan lampu.",
+    time: "4 menit",
+    level: "Listrik dasar",
+    intro: "Tegangan mendorong aliran muatan listrik, arus mengukur alirannya, dan hambatan menahan aliran tersebut.",
+    story: "Rangkaian sederhana memiliki hambatan 3 ohm dan dialiri arus 2 ampere.",
+    concept: "Hukum Ohm menghubungkan ketiganya: tegangan sama dengan arus dikali hambatan.",
+    formula: "tegangan = arus × hambatan (V = I × R)",
+    steps: [
+      "Arus = 2 ampere (A).",
+      "Hambatan = 3 ohm (Ω).",
+      "Tegangan = 2 × 3 = 6 volt (V)."
+    ],
+    example: "Jika tegangan tetap, hambatan lebih besar membuat arus lebih kecil.",
+    quiz: {
+      prompt: "Tegangan 12 V dipasang pada hambatan 3 Ω. Berapa arusnya?",
+      choices: ["4 A", "36 A", "9 A", "15 A"],
+      answer: 0,
+      hint: "Dari V = I × R, susun ulang menjadi I = V ÷ R.",
+      explain: "Benar! I = 12 V ÷ 3 Ω = 4 A."
+    }
+  },
+  {
     id: "gaya",
     subject: "fisika",
     icon: "🛒",
@@ -247,6 +409,7 @@ const lessons = [
 const storageKey = "ruang-nalar-selesai-v1";
 const grid = document.querySelector("#lesson-grid");
 const emptyState = document.querySelector("#empty-state");
+const lessonSearch = document.querySelector("#lesson-search");
 const catalog = document.querySelector("#materi");
 const lessonView = document.querySelector("#lesson-view");
 const lessonContent = document.querySelector("#lesson-content");
@@ -256,6 +419,7 @@ const progressMessage = document.querySelector("#progress-message");
 const headerCompleted = document.querySelector("#header-completed");
 const activeFilterButtons = document.querySelectorAll("[data-filter]");
 let activeFilter = "semua";
+let searchQuery = "";
 let activeLesson = null;
 let answeredCorrectly = false;
 let completedLessons = loadProgress();
@@ -312,7 +476,12 @@ function renderProgress() {
 
 function renderCards() {
   const visibleLessons = lessons.filter(
-    (lesson) => activeFilter === "semua" || lesson.subject === activeFilter
+    (lesson) =>
+      (activeFilter === "semua" || lesson.subject === activeFilter) &&
+      [lesson.title, lesson.tagline, lesson.level, lesson.intro, lesson.subject]
+        .join(" ")
+        .toLocaleLowerCase("id")
+        .includes(searchQuery)
   );
 
   grid.innerHTML = visibleLessons
@@ -336,6 +505,9 @@ function renderCards() {
     .join("");
 
   emptyState.hidden = visibleLessons.length > 0;
+  emptyState.textContent = searchQuery
+    ? `Belum ada materi yang cocok dengan “${lessonSearch.value.trim()}”. Coba kata lain.`
+    : "Belum ada misi di sini. Coba pilih kategori lain.";
 }
 
 function renderLesson(lesson) {
@@ -475,6 +647,11 @@ activeFilterButtons.forEach((button) => {
     });
     renderCards();
   });
+});
+
+lessonSearch.addEventListener("input", () => {
+  searchQuery = lessonSearch.value.trim().toLocaleLowerCase("id");
+  renderCards();
 });
 
 grid.addEventListener("click", (event) => {

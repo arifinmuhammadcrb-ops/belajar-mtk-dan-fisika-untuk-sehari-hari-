@@ -62,7 +62,7 @@
           </div>
         </div>
         <div class="progress-controls">
-          <div class="progress-track" role="progressbar" aria-label="Progres misi" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+          <div class="progress-track" role="progressbar" aria-label="Progres misi" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0">
             <div class="progress-fill" id="progress-fill"></div>
           </div>
           <button class="reset-progress" id="reset-progress" type="button" hidden>Mulai ulang</button>
@@ -82,6 +82,8 @@
           <button class="filter-button is-active" type="button" data-filter="semua" aria-pressed="true">Semua</button>
           <button class="filter-button" type="button" data-filter="matematika" aria-pressed="false">✳ Matematika</button>
           <button class="filter-button" type="button" data-filter="fisika" aria-pressed="false">↗ Fisika</button>
+          <label class="search-label" for="lesson-search">Cari materi</label>
+          <input class="lesson-search" id="lesson-search" type="search" placeholder="Contoh: luas, listrik..." autocomplete="off">
         </div>
 
         <div class="lesson-grid" id="lesson-grid"></div>
